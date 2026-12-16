@@ -3698,6 +3698,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="RedditLens">
+<style>
+/* The credit bar is smaller and steps aside while the guide / terms window is open */
+#rl-info-overlay[style*="flex"] ~ #rl-credit{display:none !important}
+#rl-credit span{line-height:1.3}
+.rl-info-box{max-height:calc(100dvh - 32px)}
+</style>
 </head>
 <body>
 
@@ -12501,8 +12507,9 @@ document.getElementById('username-input').addEventListener('keydown', e => {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 8px;
-  padding: 5px 16px;
+  flex-wrap: wrap;
+  gap: 1px 8px;
+  padding: 3px 10px;
   background: linear-gradient(90deg, transparent, rgba(10,10,15,0.82) 15%, rgba(10,10,15,0.82) 85%, transparent);
   border-top: 1px solid rgba(61,16,16,0.35);
   pointer-events: none;
