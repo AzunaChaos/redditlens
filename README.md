@@ -6,7 +6,7 @@ RedditLens turns raw Reddit history into something readable. Enter a username, a
 
 No login. No backend server. No account. It runs entirely in your browser as a single HTML file.
 
-**▶ Use it now:** `https://YOUR-USERNAME.github.io/redditlens`
+**▶ Use it now:** `https://azunachaos.github.io/redditlens`
 *(open the link, then use your browser's menu → **Install app** / **Add to Home screen**)*
 
 ---
